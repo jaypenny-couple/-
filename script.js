@@ -498,6 +498,18 @@ if (navToggle && siteNav) {
   ];
   // 手動公告以年月為鍵；同月的清單會完整取代自動計算的公休日。
   const manualNotices = {
+    "2026-12": {
+      rule: "12 月公休日及營業調整如下，預約前請先確認時間。",
+      entries: [
+        { day: 2, label: "IRIS、CINDY 前往新竹尖石鄉義剪", isFeatured: true },
+        { day: 7, label: "公休" },
+        { day: 8, label: "月會，中午 12 點開始營業", isFeatured: true },
+        { day: 13, label: "公休" },
+        { day: 15, label: "大掃除，下午 1 點開始營業", isFeatured: true },
+        { day: 21, label: "公休" },
+        { day: 27, label: "公休" },
+      ],
+    },
     "2026-11": {
       rule: "2026 年 11 月公休日與 11/10 月會營業時間如下，預約前請先避開公休日；11/10 將於中午 12 點開始營業。",
       entries: [
